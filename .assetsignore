@@ -1,0 +1,13 @@
+.git/
+.github/
+.gitignore
+node_modules/
+.env*
+.dev.vars*
+wrangler.jsonc
+.assetsignore
+README.md
+readme.md
+SEO-CHANGES.md
+CNAME
+.nojekyll
