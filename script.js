@@ -1,18 +1,18 @@
 const translations = {
   "en": {
-    "title": "German Sandoval | Cloud, DevOps & Infrastructure Consultant",
-    "description": "Cloud, DevOps and infrastructure consulting by German Sandoval: Azure, OpenTofu, Terraform, Ansible, automation, observability, backup and disaster recovery.",
+    "title": "German Sandoval | Infrastructure Audits, Automation & Consulting",
+    "description": "Fixed-scope infrastructure audits, cloud cost optimization, automation and fractional architecture. Remote consulting for IT teams and MSPs.",
     "nav.services": "Services",
-    "nav.solutions": "Solutions",
+    "nav.solutions": "Pricing",
     "nav.process": "Process",
     "nav.stack": "Stack",
     "nav.portfolio": "Portfolio",
-    "nav.cta": "Book a Consultation",
-    "hero.eyebrow": "INFRASTRUCTURE · CLOUD · AUTOMATION",
-    "hero.title": "Cloud, DevOps & infrastructure automation that reduces <span>manual work.</span>",
-    "hero.lead": "I help companies design, automate, modernize and secure infrastructure across on-premises and cloud environments reducing operational risk, improving reliability, and making environments repeatable by design.",
-    "hero.ctaPrimary": "Book an Infrastructure Assessment",
-    "hero.ctaSecondary": "Explore Services",
+    "nav.cta": "Request a discovery call",
+    "hero.eyebrow": "INDEPENDENT INFRASTRUCTURE CONSULTING · REMOTE",
+    "hero.title": "Lower infrastructure costs. <span>Build resilience.</span>",
+    "hero.lead": "I help IT teams, SaaS companies and MSPs identify avoidable cloud costs, reduce operational risk and automate hybrid infrastructure. Start with a fixed-scope assessment and a practical roadmap.",
+    "hero.ctaPrimary": "Explore the $1,500 audit",
+    "hero.ctaSecondary": "Request a free discovery call",
     "hero.proofCloud": "Cloud & Hybrid",
     "hero.proofCloudSub": "Azure · VMware · Proxmox",
     "hero.proofAutomation": "Automation",
@@ -111,9 +111,9 @@ const translations = {
     "about.copy1": "I work across infrastructure, cloud, automation and reliability to help organizations turn complex environments into platforms that are easier to deploy, secure, monitor and recover.",
     "about.copy2": "My approach connects architecture with day-to-day operations: provisioning through Infrastructure as Code, configuration through automation, controlled deployment pipelines, observability, backup and documented recovery procedures.",
     "about.copy3": "The result is infrastructure that does not depend on tribal knowledge or repetitive manual work.",
-    "portfolio.eyebrow": "PORTFOLIO",
+    "portfolio.eyebrow": "TECHNICAL PROOF · PUBLIC LABS",
     "portfolio.title": "Hands-on infrastructure projects, built and automated end to end.",
-    "portfolio.copy": "A growing collection of labs and reference implementations across Linux virtualization, Microsoft Hyper-V and Azure.",
+    "portfolio.copy": "Explore my public reference implementations. These are demonstration labs, not customer case studies or production guarantees.",
     "portfolio.libvirt.kicker": "LINUX VIRTUALIZATION",
     "portfolio.libvirt.title": "Libvirt / QEMU / KVM",
     "portfolio.libvirt.copy": "Reproducible virtual infrastructure built with OpenTofu, cloud-init and Ansible.",
@@ -220,22 +220,141 @@ const translations = {
     "stack.azure": "Microsoft Azure",
     "contact.mailSubject": "Infrastructure Assessment",
     "packages.automation.title": "Automation",
-    "pkg.automation": "Automation"
+    "pkg.automation": "Automation",
+    "nav.store": "Digital products",
+    "sales.feature": "SIGNATURE OFFER",
+    "sales.audit": "Infrastructure Cost & Resilience Audit",
+    "sales.meta": "10 business days · Remote · Up to 30 workloads",
+    "sales.b0": "Cost and risk findings, prioritized by impact",
+    "sales.b1": "Current-state architecture and recovery gaps",
+    "sales.b2": "90-day roadmap and executive readout",
+    "sales.cta": "Request this audit",
+    "sales.note": "Fixed scope confirmed before work begins.",
+    "pricing.eyebrow": "FIXED-SCOPE CONSULTING",
+    "pricing.title": "Start with a clear plan, not a long contract.",
+    "pricing.copy": "Choose an infrastructure audit based on the size of your environment. Intended for small and mid-sized IT teams and MSPs.",
+    "pricing.essential.title": "Essential",
+    "pricing.essential.duration": "5 business days · 10 workloads",
+    "pricing.essential.desc": "One environment; baseline findings and next steps.",
+    "pricing.essential.b0": "Inventory and cost review",
+    "pricing.essential.b1": "Backup and risk checklist",
+    "pricing.essential.b2": "Prioritized findings report",
+    "pricing.essential.cta": "Request Essential",
+    "pricing.recommended": "RECOMMENDED",
+    "pricing.professional.title": "Professional",
+    "pricing.professional.duration": "10 business days · 30 workloads",
+    "pricing.professional.desc": "Hybrid infrastructure assessment with an actionable roadmap.",
+    "pricing.professional.b0": "Detailed cost and resilience assessment",
+    "pricing.professional.b1": "Architecture diagram and risk register",
+    "pricing.professional.b2": "90-day roadmap and executive presentation",
+    "pricing.professional.b3": "7 days of clarification by email",
+    "pricing.professional.cta": "Request Professional",
+    "pricing.advanced.title": "Advanced",
+    "pricing.advanced.duration": "10 business days · 60 workloads",
+    "pricing.advanced.desc": "Multiple environments; deeper dependency and recovery analysis.",
+    "pricing.advanced.b0": "Everything in Professional",
+    "pricing.advanced.b1": "Multi-environment dependency review",
+    "pricing.advanced.b2": "Recovery and automation recommendations",
+    "pricing.advanced.b3": "30 days of clarification by email",
+    "pricing.advanced.cta": "Request Advanced",
+    "pricing.terms": "Prices are proposed starting fees in USD, subject to written scope confirmation. A workload is a VM, server or cloud compute instance. Read-only review; implementation, penetration testing, compliance certification and emergency support are excluded. Billing terms: 50% at kickoff and 50% at delivery.",
+    "pricing.more": "Continue into implementation or ongoing advisory",
+    "pricing.automation.title": "Automation implementation",
+    "pricing.automation.price": "From $2,000 USD",
+    "pricing.automation.desc": "Terraform / OpenTofu, Ansible, CI/CD and repeatable configuration. Scoped after discovery.",
+    "pricing.automation.cta": "Discuss scope",
+    "pricing.modernization.title": "Cloud & hybrid modernization",
+    "pricing.modernization.price": "From $4,000 USD",
+    "pricing.modernization.desc": "Migration architecture, virtualization and infrastructure modernization. Scoped after discovery.",
+    "pricing.modernization.cta": "Discuss scope",
+    "pricing.retainer.title": "Fractional infrastructure architect",
+    "pricing.retainer.price": "From $1,000 / month USD",
+    "pricing.retainer.desc": "Architecture reviews, planning and scheduled advisory. Hours, response times and exclusions agreed in writing; no 24/7 coverage.",
+    "pricing.retainer.cta": "Discuss scope",
+    "store.eyebrow": "DIGITAL PRODUCTS & LABS",
+    "store.title": "Build your own infrastructure, with a head start.",
+    "store.copy": "Practical resources for sysadmins, consultants and MSPs. Download the free starter now, or register your interest in planned paid editions.",
+    "store.free.label": "AVAILABLE NOW",
+    "store.free.title": "Infrastructure Review Starter",
+    "store.free.price": "Free",
+    "store.free.desc": "A bilingual checklist and CSV inventory template to begin a cost and resilience review. No email required.",
+    "store.free.cta": "Download free starter",
+    "store.toolkit.status": "PLANNED EDITION",
+    "store.toolkit.title": "Infrastructure Audit Toolkit",
+    "store.toolkit.desc": "Planned: full assessment templates, risk matrix, report and 90-day roadmap.",
+    "store.toolkit.cta": "Register interest",
+    "store.drkit.status": "PLANNED EDITION",
+    "store.drkit.title": "Disaster Recovery Documentation Kit",
+    "store.drkit.desc": "Planned: RPO/RTO worksheet, recovery runbook and restore-test evidence templates.",
+    "store.drkit.cta": "Register interest",
+    "store.pxc.status": "PLANNED EDITION",
+    "store.pxc.title": "Percona XtraDB Cluster Lab",
+    "store.pxc.desc": "Planned: guided exercises based on the published OpenTofu and Ansible reference lab.",
+    "store.pxc.cta": "Register interest",
+    "store.vault.status": "PLANNED EDITION",
+    "store.vault.title": "Vault Raft HA Lab",
+    "store.vault.desc": "Planned: guided lab for three-node Raft, TLS and failover validation.",
+    "store.vault.cta": "Register interest",
+    "store.haproxy.status": "PLANNED EDITION",
+    "store.haproxy.title": "HAProxy HA Lab",
+    "store.haproxy.desc": "Planned: guided lab covering provisioning, load balancing and virtual-IP failover.",
+    "store.haproxy.cta": "Register interest",
+    "store.note": "Paid editions are not available for purchase yet; displayed prices are indicative. Interest requests do not create an order or collect payment. Existing public repositories remain freely accessible.",
+    "lead.eyebrow": "LET’S TALK",
+    "lead.title": "Tell me what you need to improve.",
+    "lead.copy": "Request a free 20-minute discovery conversation, an audit proposal, an MSP partnership, or updates on a planned product. No obligation.",
+    "lead.privacy": "This form prepares an email on your device. It does not submit information to a server. Do not include credentials, secrets or customer data.",
+    "lead.name": "Your name",
+    "lead.email": "Work email",
+    "lead.company": "Company (optional)",
+    "lead.offer": "I’m interested in",
+    "offer.discovery": "Free discovery call",
+    "offer.essential": "Essential audit — $750",
+    "offer.professional": "Professional audit — $1,500",
+    "offer.advanced": "Advanced audit — $3,000",
+    "offer.automation": "Automation implementation",
+    "offer.modernization": "Cloud modernization",
+    "offer.retainer": "Fractional architect / retainer",
+    "offer.msp": "MSP partnership",
+    "offer.toolkit": "Audit Toolkit — product interest",
+    "offer.drkit": "Disaster Recovery Kit — product interest",
+    "offer.pxc": "Percona lab — product interest",
+    "offer.vault": "Vault lab — product interest",
+    "offer.haproxy": "HAProxy lab — product interest",
+    "lead.message": "What are your priorities? (optional)",
+    "lead.send": "Open email draft",
+    "lead.copyDraft": "Copy email draft",
+    "lead.copied": "Draft copied. Paste it into your email and send it to german.sandoval@outlook.com.",
+    "lead.copyFail": "Copy unavailable. Use the email button instead.",
+    "lead.opened": "Your email app should open. Review and send the draft yourself; nothing has been submitted.",
+    "lead.subject": "Business inquiry",
+    "services.msp.cta": "Discuss an MSP partnership",
+    "faq.eyebrow": "BEFORE YOU ENGAGE",
+    "faq.title": "Frequently asked questions",
+    "faq.copy": "Clear scope and expectations before we start.",
+    "faq.q0": "What happens in the 10-day audit?",
+    "faq.a0": "Day 1 discovery; days 2–3 inventory; day 4 costs; day 5 resilience; day 6 access and configuration baseline; day 7 automation; days 8–9 report and roadmap; day 10 executive readout. Timing begins after access and scope confirmation.",
+    "faq.q1": "Will you make changes to production?",
+    "faq.a1": "No. Audits are read-only and use agreed access or customer-provided evidence. Changes require a separate implementation scope.",
+    "faq.q2": "Do you guarantee savings or compliance?",
+    "faq.a2": "No. Findings estimate opportunities using available evidence. Results depend on implementation and operating constraints; an audit is not certification.",
+    "faq.q3": "Can I buy a digital product today?",
+    "faq.a3": "The starter is available free. Paid editions are planned, not yet offered for sale. Register interest if you want to discuss availability."
   },
   "es": {
-    "title": "German Sandoval | Consultor Cloud, DevOps e Infraestructura",
-    "description": "Consultoría Cloud, DevOps e infraestructura por German Sandoval: Azure, OpenTofu, Terraform, Ansible, automatización, observabilidad, backup y recuperación ante desastres.",
+    "title": "German Sandoval | Auditorías de infraestructura, automatización y consultoría",
+    "description": "Auditorías de infraestructura, optimización de costos cloud, automatización y arquitectura bajo demanda. Consultoría remota para equipos TI y MSP.",
     "nav.services": "Servicios",
-    "nav.solutions": "Soluciones",
+    "nav.solutions": "Precios",
     "nav.process": "Proceso",
     "nav.stack": "Tecnologías",
     "nav.portfolio": "Portafolio",
-    "nav.cta": "Agendar una consulta",
-    "hero.eyebrow": "INFRAESTRUCTURA · CLOUD · AUTOMATIZACIÓN",
-    "hero.title": "Automatización Cloud, DevOps e infraestructura que reduce el <span>trabajo manual.</span>",
-    "hero.lead": "Ayudo a empresas a diseñar, automatizar, modernizar y asegurar su infraestructura en entornos on-premises y cloud, reduciendo el riesgo operativo, mejorando la confiabilidad y creando ambientes repetibles por diseño.",
-    "hero.ctaPrimary": "Solicitar un Assessment de Infraestructura",
-    "hero.ctaSecondary": "Explorar servicios",
+    "nav.cta": "Solicitar una llamada",
+    "hero.eyebrow": "CONSULTORÍA INDEPENDIENTE DE INFRAESTRUCTURA · REMOTA",
+    "hero.title": "Reduce costos de infraestructura. <span>Mejora la resiliencia.</span>",
+    "hero.lead": "Ayudo a equipos TI, empresas SaaS y MSP a identificar costos cloud evitables, reducir riesgos operativos y automatizar infraestructura híbrida. Empieza con una evaluación de alcance fijo y un plan de acción.",
+    "hero.ctaPrimary": "Explora la auditoría de USD 1.500",
+    "hero.ctaSecondary": "Solicita una llamada inicial gratuita",
     "hero.proofCloud": "Cloud e híbrido",
     "hero.proofCloudSub": "Azure · VMware · Proxmox",
     "hero.proofAutomation": "Automatización",
@@ -334,9 +453,9 @@ const translations = {
     "about.copy1": "Trabajo en infraestructura, cloud, automatización y confiabilidad para ayudar a las organizaciones a transformar ambientes complejos en plataformas más fáciles de desplegar, asegurar, monitorear y recuperar.",
     "about.copy2": "Mi enfoque conecta la arquitectura con la operación diaria: aprovisionamiento mediante Infraestructura como Código, configuración automatizada, pipelines de despliegue controlados, observabilidad, backup y procedimientos de recuperación documentados.",
     "about.copy3": "El resultado es una infraestructura que no depende del conocimiento concentrado en pocas personas ni del trabajo manual repetitivo.",
-    "portfolio.eyebrow": "PORTAFOLIO",
+    "portfolio.eyebrow": "EVIDENCIA TÉCNICA · LABORATORIOS PÚBLICOS",
     "portfolio.title": "Proyectos prácticos de infraestructura, construidos y automatizados de principio a fin.",
-    "portfolio.copy": "Una colección en crecimiento de laboratorios e implementaciones de referencia en virtualización Linux, Microsoft Hyper-V y Azure.",
+    "portfolio.copy": "Explora mis implementaciones públicas de referencia. Son laboratorios de demostración, no casos de clientes ni garantías de producción.",
     "portfolio.libvirt.kicker": "VIRTUALIZACIÓN LINUX",
     "portfolio.libvirt.title": "Libvirt / QEMU / KVM",
     "portfolio.libvirt.copy": "Infraestructura virtual reproducible construida con OpenTofu, cloud-init y Ansible.",
@@ -443,7 +562,126 @@ const translations = {
     "stack.azure": "Microsoft Azure",
     "contact.mailSubject": "Assessment de Infraestructura",
     "packages.automation.title": "Automatización",
-    "pkg.automation": "Automatización"
+    "pkg.automation": "Automatización",
+    "nav.store": "Productos digitales",
+    "sales.feature": "SERVICIO PRINCIPAL",
+    "sales.audit": "Auditoría de costos y resiliencia de infraestructura",
+    "sales.meta": "10 días hábiles · Remoto · Hasta 30 cargas de trabajo",
+    "sales.b0": "Hallazgos de costos y riesgos, priorizados por impacto",
+    "sales.b1": "Arquitectura actual y brechas de recuperación",
+    "sales.b2": "Plan de 90 días y presentación ejecutiva",
+    "sales.cta": "Solicitar esta auditoría",
+    "sales.note": "Alcance fijo confirmado antes de iniciar.",
+    "pricing.eyebrow": "CONSULTORÍA DE ALCANCE FIJO",
+    "pricing.title": "Empieza con un plan claro, no con un contrato largo.",
+    "pricing.copy": "Elige una auditoría según el tamaño de tu entorno. Diseñada para equipos TI pequeños y medianos y MSP.",
+    "pricing.essential.title": "Esencial",
+    "pricing.essential.duration": "5 días hábiles · 10 cargas",
+    "pricing.essential.desc": "Un entorno; hallazgos básicos y próximos pasos.",
+    "pricing.essential.b0": "Inventario y revisión de costos",
+    "pricing.essential.b1": "Lista de riesgos y backups",
+    "pricing.essential.b2": "Informe de hallazgos priorizados",
+    "pricing.essential.cta": "Solicitar Esencial",
+    "pricing.recommended": "RECOMENDADO",
+    "pricing.professional.title": "Profesional",
+    "pricing.professional.duration": "10 días hábiles · 30 cargas",
+    "pricing.professional.desc": "Evaluación de infraestructura híbrida con plan de acción.",
+    "pricing.professional.b0": "Evaluación detallada de costos y resiliencia",
+    "pricing.professional.b1": "Diagrama de arquitectura y registro de riesgos",
+    "pricing.professional.b2": "Plan de 90 días y presentación ejecutiva",
+    "pricing.professional.b3": "7 días de aclaraciones por correo",
+    "pricing.professional.cta": "Solicitar Profesional",
+    "pricing.advanced.title": "Avanzado",
+    "pricing.advanced.duration": "10 días hábiles · 60 cargas",
+    "pricing.advanced.desc": "Varios entornos; análisis ampliado de dependencias y recuperación.",
+    "pricing.advanced.b0": "Todo lo incluido en Profesional",
+    "pricing.advanced.b1": "Revisión de dependencias entre entornos",
+    "pricing.advanced.b2": "Recomendaciones de recuperación y automatización",
+    "pricing.advanced.b3": "30 días de aclaraciones por correo",
+    "pricing.advanced.cta": "Solicitar Avanzado",
+    "pricing.terms": "Precios iniciales propuestos en USD, sujetos a confirmación escrita del alcance. Una carga equivale a una VM, servidor o instancia cloud. Revisión de solo lectura; no incluye implementación, pentesting, certificación de cumplimiento ni soporte de emergencias. Pago: 50% al inicio y 50% a la entrega.",
+    "pricing.more": "Continúa con implementación o asesoría continua",
+    "pricing.automation.title": "Implementación de automatización",
+    "pricing.automation.price": "Desde $2,000 USD",
+    "pricing.automation.desc": "Terraform / OpenTofu, Ansible, CI/CD y configuración repetible. Alcance tras la llamada inicial.",
+    "pricing.automation.cta": "Consultar alcance",
+    "pricing.modernization.title": "Modernización cloud e híbrida",
+    "pricing.modernization.price": "Desde $4,000 USD",
+    "pricing.modernization.desc": "Arquitectura de migración, virtualización y modernización. Alcance tras la llamada inicial.",
+    "pricing.modernization.cta": "Consultar alcance",
+    "pricing.retainer.title": "Arquitecto de infraestructura bajo demanda",
+    "pricing.retainer.price": "Desde $1,000 / mes USD",
+    "pricing.retainer.desc": "Revisión de arquitectura, planeación y asesoría programada. Horas, tiempos de respuesta y exclusiones por escrito; sin cobertura 24/7.",
+    "pricing.retainer.cta": "Consultar alcance",
+    "store.eyebrow": "PRODUCTOS DIGITALES Y LABORATORIOS",
+    "store.title": "Construye tu infraestructura con una ventaja.",
+    "store.copy": "Recursos prácticos para administradores, consultores y MSP. Descarga el recurso gratuito o registra tu interés en las ediciones de pago previstas.",
+    "store.free.label": "DISPONIBLE AHORA",
+    "store.free.title": "Kit inicial de revisión de infraestructura",
+    "store.free.price": "Gratis",
+    "store.free.desc": "Lista bilingüe y plantilla CSV de inventario para iniciar una revisión de costos y resiliencia. Sin correo obligatorio.",
+    "store.free.cta": "Descargar kit gratuito",
+    "store.toolkit.status": "EDICIÓN PREVISTA",
+    "store.toolkit.title": "Kit de auditoría de infraestructura",
+    "store.toolkit.desc": "Previsto: plantillas completas, matriz de riesgos, informe y plan de 90 días.",
+    "store.toolkit.cta": "Registrar interés",
+    "store.drkit.status": "EDICIÓN PREVISTA",
+    "store.drkit.title": "Kit de documentación de recuperación",
+    "store.drkit.desc": "Previsto: hoja de RPO/RTO, procedimientos de recuperación y plantillas de evidencia de pruebas.",
+    "store.drkit.cta": "Registrar interés",
+    "store.pxc.status": "EDICIÓN PREVISTA",
+    "store.pxc.title": "Laboratorio Percona XtraDB Cluster",
+    "store.pxc.desc": "Previsto: ejercicios guiados basados en el laboratorio publicado con OpenTofu y Ansible.",
+    "store.pxc.cta": "Registrar interés",
+    "store.vault.status": "EDICIÓN PREVISTA",
+    "store.vault.title": "Laboratorio Vault Raft HA",
+    "store.vault.desc": "Previsto: laboratorio guiado de tres nodos Raft, TLS y validación de failover.",
+    "store.vault.cta": "Registrar interés",
+    "store.haproxy.status": "EDICIÓN PREVISTA",
+    "store.haproxy.title": "Laboratorio HAProxy HA",
+    "store.haproxy.desc": "Previsto: laboratorio guiado de aprovisionamiento, balanceo y failover de IP virtual.",
+    "store.haproxy.cta": "Registrar interés",
+    "store.note": "Las ediciones de pago aún no están disponibles; los precios son indicativos. Registrar interés no genera un pedido ni cobra dinero. Los repositorios públicos existentes siguen accesibles.",
+    "lead.eyebrow": "HABLEMOS",
+    "lead.title": "Cuéntame qué necesitas mejorar.",
+    "lead.copy": "Solicita una llamada inicial gratuita de 20 minutos, una propuesta de auditoría, una alianza MSP o novedades de un producto previsto. Sin compromiso.",
+    "lead.privacy": "Este formulario prepara un correo en tu dispositivo. No envía información a un servidor. No incluyas credenciales, secretos ni datos de clientes.",
+    "lead.name": "Tu nombre",
+    "lead.email": "Correo laboral",
+    "lead.company": "Empresa (opcional)",
+    "lead.offer": "Me interesa",
+    "offer.discovery": "Llamada inicial gratuita",
+    "offer.essential": "Auditoría Esencial — USD 750",
+    "offer.professional": "Auditoría Profesional — USD 1.500",
+    "offer.advanced": "Auditoría Avanzada — USD 3.000",
+    "offer.automation": "Implementación de automatización",
+    "offer.modernization": "Modernización cloud",
+    "offer.retainer": "Arquitecto bajo demanda",
+    "offer.msp": "Alianza MSP",
+    "offer.toolkit": "Kit de auditoría — interés",
+    "offer.drkit": "Kit de recuperación — interés",
+    "offer.pxc": "Laboratorio Percona — interés",
+    "offer.vault": "Laboratorio Vault — interés",
+    "offer.haproxy": "Laboratorio HAProxy — interés",
+    "lead.message": "¿Cuáles son tus prioridades? (opcional)",
+    "lead.send": "Abrir borrador de correo",
+    "lead.copyDraft": "Copiar borrador de correo",
+    "lead.copied": "Borrador copiado. Pégalo en tu correo y envíalo a german.sandoval@outlook.com.",
+    "lead.copyFail": "No se pudo copiar. Usa el botón de correo.",
+    "lead.opened": "Tu aplicación de correo debería abrirse. Revisa y envía el borrador; no se ha enviado nada.",
+    "lead.subject": "Consulta comercial",
+    "services.msp.cta": "Consultar una alianza MSP",
+    "faq.eyebrow": "ANTES DE CONTRATAR",
+    "faq.title": "Preguntas frecuentes",
+    "faq.copy": "Alcance y expectativas claros antes de comenzar.",
+    "faq.q0": "¿Qué ocurre en la auditoría de 10 días?",
+    "faq.a0": "Día 1 descubrimiento; días 2–3 inventario; día 4 costos; día 5 resiliencia; día 6 línea base de accesos y configuración; día 7 automatización; días 8–9 informe y plan; día 10 presentación ejecutiva. El plazo inicia tras confirmar accesos y alcance.",
+    "faq.q1": "¿Harás cambios en producción?",
+    "faq.a1": "No. Las auditorías son de solo lectura y usan accesos acordados o evidencia del cliente. Los cambios requieren un alcance separado.",
+    "faq.q2": "¿Garantizas ahorros o cumplimiento?",
+    "faq.a2": "No. Los hallazgos estiman oportunidades según la evidencia disponible. Los resultados dependen de la implementación y restricciones; una auditoría no es una certificación.",
+    "faq.q3": "¿Puedo comprar un producto digital hoy?",
+    "faq.a3": "El kit inicial es gratuito. Las ediciones de pago están previstas, aún no se venden. Registra tu interés para consultar disponibilidad."
   }
 };
 
@@ -517,7 +755,9 @@ function setLanguage(lang) {
     button.setAttribute("aria-pressed", String(active));
   });
 
-  localStorage.setItem("portfolio-language", lang);
+  try { localStorage.setItem("portfolio-language", lang); } catch (_) {}
+  const status = document.getElementById("leadStatus");
+  if (status) status.textContent = "";
 }
 
 document.querySelectorAll(".lang-btn").forEach(button => {
@@ -526,9 +766,10 @@ document.querySelectorAll(".lang-btn").forEach(button => {
   });
 });
 
-const storedLanguage = localStorage.getItem("portfolio-language");
+let storedLanguage;
+try { storedLanguage = localStorage.getItem("portfolio-language"); } catch (_) {}
 const browserLanguage = navigator.language?.toLowerCase().startsWith("es") ? "es" : "en";
-setLanguage(storedLanguage || browserLanguage);
+setLanguage(["en", "es"].includes(storedLanguage) ? storedLanguage : browserLanguage);
 
 /* ---------- Back to top anchor ---------- */
 const backToTop = document.getElementById("backToTop");
@@ -551,6 +792,53 @@ if (backToTop) {
         "",
         window.location.pathname + window.location.search
       );
+    }
+  });
+}
+
+/* Sales inquiries: static GitHub Pages, no server-side collection. */
+const leadForm = document.getElementById("leadForm");
+const leadOffer = document.getElementById("lead-offer");
+const leadStatus = document.getElementById("leadStatus");
+const contactEmail = "german.sandoval@outlook.com";
+const currentDictionary = () => translations[document.documentElement.lang] || translations.en;
+document.querySelectorAll("[data-offer]").forEach(link => link.addEventListener("click", () => {
+  if (leadOffer && Array.from(leadOffer.options).some(option => option.value === link.dataset.offer)) {
+    leadOffer.value = link.dataset.offer;
+    if (leadStatus) leadStatus.textContent = "";
+  }
+}));
+function prepareLead() {
+  const dictionary = currentDictionary();
+  const data = new FormData(leadForm);
+  const offer = leadOffer.options[leadOffer.selectedIndex].textContent;
+  const subject = `${dictionary["lead.subject"]}: ${offer}`;
+  const body = [
+    `${dictionary["lead.name"]}: ${data.get("name")}`,
+    `${dictionary["lead.email"]}: ${data.get("email")}`,
+    `${dictionary["lead.company"]}: ${data.get("company") || "-"}`,
+    `${dictionary["lead.offer"]}: ${offer}`,
+    "", `${dictionary["lead.message"]}:`, data.get("message") || "-"
+  ].join("\n");
+  return {subject, body};
+}
+if (leadForm) {
+  leadForm.querySelectorAll("button").forEach(button => { button.disabled = false; });
+  leadForm.addEventListener("submit", event => {
+    event.preventDefault();
+    if (!leadForm.reportValidity()) return;
+    const {subject, body} = prepareLead();
+    leadStatus.textContent = currentDictionary()["lead.opened"];
+    window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+  document.getElementById("copyLead").addEventListener("click", async () => {
+    if (!leadForm.reportValidity()) return;
+    const {subject, body} = prepareLead();
+    try {
+      await navigator.clipboard.writeText(`To: ${contactEmail}\nSubject: ${subject}\n\n${body}`);
+      leadStatus.textContent = currentDictionary()["lead.copied"];
+    } catch (_) {
+      leadStatus.textContent = currentDictionary()["lead.copyFail"];
     }
   });
 }

@@ -1,87 +1,28 @@
-# German Sandoval — Infrastructure, Cloud & Automation Portfolio
+# GermanSandoval.tech - consulting and digital products
 
-Bilingual English/Spanish static portfolio website prepared for GitHub Pages.
+Bilingual static site for GitHub Pages. No build step or server required.
+
+## Deploy
+1. Back up the current repository or create a new branch.
+2. Copy this folder's contents to the repository root, including downloads and docs, and remove the old lowercase readme.md (now in docs).
+3. Keep CNAME as germansandoval.tech; retain existing DNS.
+4. Push and publish through the existing GitHub Pages workflow. Check both languages and CTAs on the live domain.
+
+## Before commercial launch
+- Review proposed USD prices and scope in index.html and both dictionaries in script.js.
+- The lead form prepares an email to the original portfolio email address. It does not submit, store or send leads. Visitors can copy the draft or use direct email/LinkedIn. Update all matching email strings in index.html and script.js to change the address.
+- Discovery calls are email requests, not confirmed bookings. Connect your own scheduling URL if desired.
+- The free starter ZIP is included in downloads/. Paid product cards are explicitly planned and link to interest inquiries, not checkout. Create and license paid products, configure payment processing and replace links only when available.
+- Public labs are reference implementations, not customer case studies. Check repository links, licensing and rights before commercialization.
+- No analytics, CRM, tracking or checkout is enabled. Add only with appropriate privacy disclosures.
+- Original social preview image retained; regenerate to reflect new positioning if desired.
+- Confirm business registration, terms, taxes and contracts before accepting engagements.
+
+## Local preview
+Run `python -m http.server 8000` from the site root, then open `http://localhost:8000`.
 
 ## Files
-
-- `index.html` — main website
-- `styles.css` — responsive styling
-- `script.js` — mobile navigation and dynamic year
-- `.nojekyll` — prevents GitHub Pages/Jekyll from altering the static site
-
-## Before publishing
-
-Contact, LinkedIn and GitHub links are already configured for German Sandoval.
-
-
-with your real contact and profile URLs.
-
-## Publish with GitHub Pages
-
-1. Create a new repository, for example `portfolio`.
-2. Upload all files from this folder to the repository root.
-3. Commit and push.
-4. In GitHub, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select:
-   - Branch: `main`
-   - Folder: `/ (root)`
-7. Save.
-
-GitHub will provide a URL similar to:
-
-`https://YOUR-USERNAME.github.io/portfolio/`
-
-## Use a custom domain
-
-Create a file called `CNAME` in the repository root containing only your domain, for example:
-
-`germansandoval.com`
-
-Then configure the DNS records with your domain provider according to GitHub Pages documentation.
-
-## Suggested positioning
-
-**Infrastructure, Cloud & Automation Consultant**
-
-> Helping companies automate, modernize and secure infrastructure across on-premises and cloud environments.
-
-## Notes
-
-The site deliberately positions services around business outcomes such as reliability, repeatability, recovery and reduced operational risk instead of presenting a simple list of tools.
-
-
-## Bilingual language switcher
-
-The site includes an **EN / ES** language selector in the navigation.
-
-- The page changes language instantly without reloading.
-- The selected language is stored in `localStorage`.
-- On the first visit, Spanish is selected automatically when the browser language starts with `es`; otherwise English is used.
-- The HTML `<html lang="">`, page title and meta description are updated dynamically.
-- No external translation API is required.
-
-
-## Back-to-top fix
-
-The footer control is now a real button instead of an anchor link.
-
-It uses JavaScript to scroll to the absolute top of the page and does not add `#top` to the URL.
-
-
-## Back-to-top link
-
-The footer uses the original link-style **Back to top / Volver arriba** control.
-
-- It points to `#top`.
-- The header is explicitly marked with `id="top"`.
-- JavaScript adds smooth scrolling while keeping the URL clean.
-- If JavaScript is unavailable, the native `href="#top"` fallback still works.
-
-## SEO files
-
-- `robots.txt` - crawler directives and sitemap discovery
-- `sitemap.xml` - canonical site URL for search engines
-- `favicon.svg` - site favicon
-- `social-card.png` - Open Graph / social sharing image
-- `index.html` - canonical, robots meta, Open Graph, Twitter Card and JSON-LD Person schema
+- index.html, styles.css, script.js: site and translations.
+- downloads/infrastructure-review-starter.zip: actual free starter files.
+- docs/percona-lab-reference.md: original lab README moved to avoid filename collision.
+- CNAME, robots.txt, sitemap.xml, favicon.svg, social-card.png: retained SEO and deployment assets.

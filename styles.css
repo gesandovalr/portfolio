@@ -1155,3 +1155,51 @@ footer {
 #top {
   scroll-margin-top: 76px;
 }
+/* Sales platform */
+html {scroll-padding-top:95px}
+.nav-links {gap:18px}
+.hero {min-height:auto;padding:88px 0 76px}
+.hero-content {display:grid;grid-template-columns:1.25fr .85fr;gap:46px;align-items:center}
+.hero h1 {font-size:clamp(3rem,5.8vw,5.6rem);line-height:1.02}
+.hero-lead {font-size:1.08rem}
+.hero-actions {margin:28px 0 32px}
+.hero-proof {margin-bottom:0}
+.sales-panel {min-width:0;margin:0}
+.sales-panel-body {padding:30px}
+.sales-panel-body h2 {font-size:clamp(1.5rem,2.5vw,2.2rem);line-height:1.2;margin:0 0 20px}
+.price {color:var(--text);font-size:clamp(2.3rem,4vw,3.3rem);font-weight:800;letter-spacing:-.05em;line-height:1.05;margin:16px 0 10px;font-variant-numeric:tabular-nums}
+.price small {font-size:.85rem;color:var(--muted);font-weight:600;letter-spacing:.03em}
+.price-note {color:var(--accent);font-size:.85rem}
+.sales-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sales-card {display:flex;flex-direction:column;min-width:0;align-items:stretch;padding:26px}
+.sales-card h3 {font-size:1.35rem;line-height:1.2;margin:12px 0 4px}
+.sales-card .btn {margin-top:auto;width:100%;text-align:center}
+.sales-card>p {margin:12px 0 20px}
+.sales-card .package-duration {margin:4px 0}
+.offer-label {align-self:flex-start;color:var(--accent);font:600 .72rem 'JetBrains Mono',monospace;letter-spacing:.07em}
+.offer-label.planned {color:var(--muted)}
+.checklist {list-style:none;padding:0!important;margin:16px 0 24px}
+.checklist li {position:relative;padding-left:22px;margin:10px 0;color:#c7d0df;font-size:.94rem}
+.checklist li:before {content:'✓';color:var(--accent);position:absolute;left:0;top:0}
+.fine-print {color:var(--muted);font-size:.85rem;line-height:1.55}
+.scope-note {border-left:2px solid var(--border);padding-left:16px;margin:26px 0 0;max-width:900px}
+.subheading {margin:50px 0 22px;font-size:1.6rem}
+.secondary-price {color:var(--accent);font-size:1.35rem;font-weight:700;margin:15px 0 0}
+#services .section-heading .btn {margin-top:12px}
+.faq-grid {display:grid;gap:12px;max-width:880px}
+.faq-grid details {background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 22px}
+.faq-grid summary {cursor:pointer;font-weight:700}
+.faq-grid p {margin-bottom:0}
+.contact-card {grid-template-columns:1fr 1fr;align-items:start;gap:42px}
+.contact-card h2 {font-size:clamp(2rem,3.5vw,3.2rem)}
+.lead-form {display:grid;gap:9px;min-width:0}
+.lead-form label {font-size:.88rem;font-weight:600;color:var(--text)}
+.lead-form input,.lead-form select,.lead-form textarea {width:100%;min-width:0;min-height:44px;padding:10px 12px;background:#090e16;border:1px solid #344054;color:var(--text);border-radius:7px;font:inherit;font-size:.95rem;margin-bottom:7px}
+.lead-form textarea {resize:vertical}
+.lead-form button {font-family:inherit;cursor:pointer}
+.lead-form .btn-primary {border:0}
+.lead-form #leadStatus {margin:0}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:980px){.hero-content,.contact-card{grid-template-columns:1fr;gap:30px}.sales-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:68px 0}}
+@media(max-width:650px){.sales-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(2.5rem,10vw,3.8rem)}.sales-panel-body,.sales-card{padding:22px}.hero-actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:0s!important}}
