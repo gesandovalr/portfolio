@@ -661,7 +661,11 @@ Connect on LinkedIn
 <a class="btn btn-primary"
    href="https://cal.com/gesora/infrastructure-discovery"
    target="_blank"
-   rel="noopener noreferrer">
+   rel="noopener noreferrer"
+    data-cal-link="gesora/infrastructure-discovery"
+    data-cal-namespace="discovery"
+    data-cal-config='{"layout":"month_view","theme":"dark"}'>
+
 Book a Discovery Call / Agendar reunión
 </a>
 </div>
@@ -706,5 +710,61 @@ Request a Proposal / Solicitar propuesta
 </div>
 </footer>
 <script defer="" src="script.js"></script>
+
+<!-- Cal.com booking popup -->
+<script id="gs-cal-popup">
+(function (C, A, L) {
+  let p = function (a, ar) { a.q.push(ar) }
+  let d = C.document
+
+  C.Cal = C.Cal || function () {
+    let cal = C.Cal
+    let ar = arguments
+
+    if (!cal.loaded) {
+      cal.ns = {}
+      cal.q = cal.q || []
+      d.head.appendChild(d.createElement("script")).src = A
+      cal.loaded = true
+    }
+
+    if (ar[0] === L) {
+      const api = function () { p(api, arguments) }
+      const namespace = ar[1]
+      api.q = api.q || []
+
+      if (typeof namespace === "string") {
+        cal.ns[namespace] = cal.ns[namespace] || api
+        p(cal.ns[namespace], ar)
+        p(cal, ["initNamespace", namespace])
+      } else p(cal, ar)
+
+      return
+    }
+
+    p(cal, ar)
+  }
+})(window, "https://app.cal.com/embed/embed.js", "init")
+
+Cal("init", "discovery", {
+  origin: "https://cal.com"
+})
+
+Cal.ns.discovery("ui", {
+  theme: "dark",
+  styles: {
+    branding: {
+      brandColor: "#7CF7C8"
+    }
+  },
+  cssVarsPerTheme: {
+    dark: {
+      "cal-brand": "#7CF7C8"
+    }
+  },
+  hideEventTypeDetails: false,
+  layout: "month_view"
+})
+</script>
 </body>
 </html>
