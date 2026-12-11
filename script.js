@@ -324,7 +324,7 @@ const translations = {
     "lead.message": "What are your priorities? (optional)",
     "lead.send": "Open email draft",
     "lead.copyDraft": "Copy email draft",
-    "lead.copied": "Draft copied. Paste it into your email and send it to german.sandoval@outlook.com.",
+    "lead.copied": "Draft copied. Paste it into your email and send it to contact@germansandoval.tech.",
     "lead.copyFail": "Copy unavailable. Use the email button instead.",
     "lead.opened": "Your email app should open. Review and send the draft yourself; nothing has been submitted.",
     "lead.subject": "Business inquiry",
@@ -666,7 +666,7 @@ const translations = {
     "lead.message": "¿Cuáles son tus prioridades? (opcional)",
     "lead.send": "Abrir borrador de correo",
     "lead.copyDraft": "Copiar borrador de correo",
-    "lead.copied": "Borrador copiado. Pégalo en tu correo y envíalo a german.sandoval@outlook.com.",
+    "lead.copied": "Borrador copiado. Pégalo en tu correo y envíalo a contact@germansandoval.tech.",
     "lead.copyFail": "No se pudo copiar. Usa el botón de correo.",
     "lead.opened": "Tu aplicación de correo debería abrirse. Revisa y envía el borrador; no se ha enviado nada.",
     "lead.subject": "Consulta comercial",
@@ -742,7 +742,7 @@ function setLanguage(lang) {
   if (emailCta) {
     const currentHref = emailCta.getAttribute("href");
     const emailMatch = currentHref.match(/^mailto:([^?]+)/);
-    const email = emailMatch ? emailMatch[1] : "german.sandoval@outlook.com";
+    const email = emailMatch ? emailMatch[1] : "contact@germansandoval.tech";
     emailCta.setAttribute(
       "href",
       `mailto:${email}?subject=${encodeURIComponent(dictionary["contact.mailSubject"])}`
@@ -800,7 +800,7 @@ if (backToTop) {
 const leadForm = document.getElementById("leadForm");
 const leadOffer = document.getElementById("lead-offer");
 const leadStatus = document.getElementById("leadStatus");
-const contactEmail = "german.sandoval@outlook.com";
+const contactEmail = "contact@germansandoval.tech";
 const currentDictionary = () => translations[document.documentElement.lang] || translations.en;
 document.querySelectorAll("[data-offer]").forEach(link => link.addEventListener("click", () => {
   if (leadOffer && Array.from(leadOffer.options).some(option => option.value === link.dataset.offer)) {
