@@ -1216,3 +1216,89 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .privacy-page .policy-content a {color: var(--accent)}
 .privacy-page .policy-content a {text-decoration: underline}
 .privacy-page .policy-content {overflow-wrap: anywhere}
+
+
+/* BEGIN GS FOOTER */
+.gs-footer {
+    padding: 32px 0 20px;
+}
+
+.gs-footer .gs-footer-inner {
+    display: block;
+}
+
+.gs-footer .gs-footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.gs-footer .gs-footer-brand strong {
+    color: #F4F7FB;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.gs-footer .gs-footer-brand p {
+    margin: 5px 0 0;
+    color: #9BA8BC;
+    font-size: 13px;
+}
+
+.gs-footer .gs-footer-navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.gs-footer .gs-footer-privacy {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+}
+
+.gs-footer .gs-footer-privacy span {
+    display: inline;
+    color: #9BA8BC;
+}
+
+.gs-footer a {
+    color: #7CF7C8;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.gs-footer a:hover {
+    text-decoration: underline;
+}
+
+.gs-footer .gs-footer-copyright {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(156, 168, 188, 0.15);
+    text-align: center;
+    color: #9BA8BC;
+    font-size: 12px;
+}
+
+@media (max-width: 640px) {
+    .gs-footer .gs-footer-main {
+        flex-direction: column;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .gs-footer .gs-footer-navigation {
+        align-items: center;
+    }
+
+    .gs-footer .gs-footer-privacy {
+        justify-content: center;
+    }
+}
+/* END GS FOOTER */
