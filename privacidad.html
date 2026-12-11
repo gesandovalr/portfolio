@@ -1,37 +1,52 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Tratamiento de Datos Personales | GS Consulting</title>
-<style>
-body {
-    margin: 0
-}
-body {
-    font-family: system-ui, sans-serif;
-    background: #0f172a;
-    color: #e2e8f0;
-    line-height: 1.75;
-}
-main {
-    max-width: 850px;
-    margin: 40px auto;
-    padding: 24px;
-}
-h1, h2 {color: #f8fafc}
-a {color: #60a5fa}
-nav {padding-bottom: 24px}
-footer {margin-top: 40px}
-</style>
+<title>Política de Tratamiento de Datos Personales | German Sandoval</title>
+<meta name="theme-color" content="#080b12">
+<link rel="canonical" href="https://germansandoval.tech/privacidad">
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
 </head>
-<body>
-<main>
-<nav>
-<a href="/">GS Consulting</a> |
-<a href="privacy.html">English / Español</a>
+<body class="privacy-page">
+<a class="skip-link" href="#main-content">Ir al contenido principal</a>
+<header class="site-header" id="top">
+<nav class="nav container">
+<a aria-label="German Sandoval home" class="brand" href="/">
+<span class="brand-mark">&lt;GS/&gt;</span>
+<span class="brand-name" data-i18n="brand.name">German Sandoval</span>
+</a>
+<button aria-expanded="false" aria-label="Open navigation" class="nav-toggle" id="navToggle">
+<span></span><span></span><span></span>
+</button>
+<div class="nav-links" id="navLinks"><a data-i18n="nav.solutions" href="/#packages">Precios</a>
+<a data-i18n="nav.services" href="/#services">Servicios</a>
+
+
+
+<a data-i18n="nav.store" href="/#store">Productos digitales</a><a data-i18n="nav.portfolio" href="/#portfolio">Portafolio</a>
+<div aria-label="Language selector" class="language-switcher">
+<a class="lang-btn" href="/privacy" hreflang="en">EN</a>
+<span>/</span>
+<a class="lang-btn active" href="/privacidad" hreflang="es" aria-current="page">ES</a>
+</div>
+<a class="nav-cta" data-offer="discovery" data-i18n="nav.cta" href="/#contact">Solicitar una llamada</a>
+</div>
 </nav>
+</header>
+<main id="main-content">
+<section class="section dark-section">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">PROTECCIÓN DE DATOS</div>
 <h1>Política de Tratamiento de Datos Personales</h1>
+</div>
+<article class="package-card policy-content">
+
 
 <p>Fecha de vigencia: 2026-12-11</p>
 <h2>1. Responsable del tratamiento</h2>
@@ -103,9 +118,40 @@ se mantendrán durante el tiempo necesario para cumplir
 las finalidades del tratamiento. Los cambios sustanciales
 se comunicarán conforme a la ley.</p>
 
-<footer>
-<a href="/">germansandoval.tech</a>
-</footer>
+
+</article>
+</div>
+</section>
 </main>
+<footer>
+<div class="container footer-inner">
+<div>
+<strong>German Sandoval</strong>
+<span data-i18n="footer.tagline">Infraestructura · Cloud · Automatización</span>
+</div>
+<div class="footer-right">
+<a href="privacy.html">Privacy Policy</a>
+<a href="privacidad.html">Política de Privacidad</a>
+
+<span>© 2026 German Sandoval</span>
+<a data-i18n="footer.top" href="#top" id="backToTop">Volver arriba ↑</a>
+</div>
+</div>
+</footer>
+<script>
+const toggle = document.getElementById('navToggle')
+const menu = document.getElementById('navLinks')
+if (toggle && menu) {
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('open')
+    toggle.setAttribute('aria-expanded', String(open))
+  })
+}
+try {
+  localStorage.setItem(
+    'portfolio-language', document.documentElement.lang
+  )
+} catch (_) {}
+</script>
 </body>
 </html>
