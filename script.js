@@ -1,7 +1,7 @@
 const translations = {
   "en": {
-    "title": "German Sandoval | Infrastructure Audits, Automation & Consulting",
-    "description": "Fixed-scope infrastructure audits, cloud cost optimization, automation and fractional architecture. Remote consulting for IT teams and MSPs.",
+    "title": "IT Infrastructure Consulting & Cloud Cost Audits | German Sandoval",
+    "description": "Reduce cloud costs, strengthen disaster recovery and automate hybrid IT. Fixed-price infrastructure audits and remote consulting for businesses and MSPs.",
     "nav.services": "Services",
     "nav.solutions": "Pricing",
     "nav.process": "Process",
@@ -342,8 +342,8 @@ const translations = {
     "faq.a3": "The starter is available free. Paid editions are planned, not yet offered for sale. Register interest if you want to discuss availability."
   },
   "es": {
-    "title": "German Sandoval | Auditorías de infraestructura, automatización y consultoría",
-    "description": "Auditorías de infraestructura, optimización de costos cloud, automatización y arquitectura bajo demanda. Consultoría remota para equipos TI y MSP.",
+    "title": "Consultoría de Infraestructura TI y Cloud | German Sandoval",
+    "description": "Reduce costos cloud, mejora la recuperación ante desastres y automatiza tu infraestructura TI. Auditorías y consultoría para empresas y MSP.",
     "nav.services": "Servicios",
     "nav.solutions": "Precios",
     "nav.process": "Proceso",
@@ -683,7 +683,7 @@ const translations = {
     "faq.q3": "¿Puedo comprar un producto digital hoy?",
     "faq.a3": "El kit inicial es gratuito. Las ediciones de pago están previstas, aún no se venden. Registra tu interés para consultar disponibilidad."
   }
-};
+}
 
 const year = document.getElementById("year");
 if (year) {
@@ -752,7 +752,7 @@ function setLanguage(lang) {
   document.querySelectorAll(".lang-btn").forEach(button => {
     const active = button.dataset.lang === lang;
     button.classList.toggle("active", active);
-    button.setAttribute("aria-pressed", String(active));
+    if (button.tagName !== "A") button.setAttribute("aria-pressed", String(active))
   });
 
   try { localStorage.setItem("portfolio-language", lang); } catch (_) {}
@@ -761,15 +761,13 @@ function setLanguage(lang) {
 }
 
 document.querySelectorAll(".lang-btn").forEach(button => {
+  if (button.tagName === "A") return
   button.addEventListener("click", () => {
     setLanguage(button.dataset.lang);
   });
 });
 
-let storedLanguage;
-try { storedLanguage = localStorage.getItem("portfolio-language"); } catch (_) {}
-const browserLanguage = navigator.language?.toLowerCase().startsWith("es") ? "es" : "en";
-setLanguage(["en", "es"].includes(storedLanguage) ? storedLanguage : browserLanguage);
+setLanguage(document.documentElement.lang === "es" ? "es" : "en")
 
 /* ---------- Back to top anchor ---------- */
 const backToTop = document.getElementById("backToTop");
